@@ -1,0 +1,1842 @@
+{
+  "id": "3e9a655e-ae7e-4ada-9e14-19fc0ccd99aa",
+  "version": "2.0",
+  "name": "RamezSeleniumIDE",
+  "url": "https://www.dubizzle.com.eg/en/",
+  "tests": [
+    {
+      "id": "a2bb3046-d505-4ff4-868c-39c704e0cf43",
+      "name": "filterAndWishlistProperty",
+      "commands": [
+        {
+          "id": "fc29a500-f7ef-4412-9c13-43ee55dc6a8e",
+          "comment": "",
+          "command": "open",
+          "target": "https://www.dubizzle.com.eg/en/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "a182b91b-2af0-444c-a54b-f66d975b0162",
+          "comment": "",
+          "command": "setWindowSize",
+          "target": "1024x629",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "d6dbbdbc-6ac2-4d59-b0ed-566fac708548",
+          "comment": "",
+          "command": "mouseOver",
+          "target": "css=.\\_37208bb9 > .a1c1940e",
+          "targets": [
+            [
+              "css=.\\_37208bb9 > .a1c1940e",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='body-wrapper']/div/header/div[2]/div[3]/div/button/span",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button/span",
+              "xpath:position"
+            ],
+            [
+              "xpath=//span[contains(.,'Login')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "895b6557-dc2c-49e4-bf8b-de1254d9c034",
+          "comment": "",
+          "command": "click",
+          "target": "css=.\\_37208bb9 > .a1c1940e",
+          "targets": [
+            [
+              "css=.\\_37208bb9 > .a1c1940e",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='body-wrapper']/div/header/div[2]/div[3]/div/button/span",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button/span",
+              "xpath:position"
+            ],
+            [
+              "xpath=//span[contains(.,'Login')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "104fe56d-2b80-409f-8e9e-d474c5cd8888",
+          "comment": "",
+          "command": "mouseOut",
+          "target": "css=.\\_37208bb9 > .a1c1940e",
+          "targets": [
+            [
+              "css=.\\_37208bb9 > .a1c1940e",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='body-wrapper']/div/header/div[2]/div[3]/div/button/span",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button/span",
+              "xpath:position"
+            ],
+            [
+              "xpath=//span[contains(.,'Login')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "fe5b4914-8c71-499e-9cb5-a28861e5a889",
+          "comment": "",
+          "command": "click",
+          "target": "css=.\\_91e21052:nth-child(4) > .\\_30de236c",
+          "targets": [
+            [
+              "css=.\\_91e21052:nth-child(4) > .\\_30de236c",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-3184-container']/div/div/div/div/div[2]/div/div[2]/button[3]/span",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[3]/span",
+              "xpath:position"
+            ],
+            [
+              "xpath=//span[contains(.,'Login with Email')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "7c0eedef-e0d7-4127-b518-e860dbdd0d7f",
+          "comment": "",
+          "command": "type",
+          "target": "id=email",
+          "targets": [
+            [
+              "id=email",
+              "id"
+            ],
+            [
+              "name=email",
+              "name"
+            ],
+            [
+              "css=#email",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='email']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-3184-container']/div/div/div/div/div[2]/div/form/div/div/div/div/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//form/div/div/div/div/input",
+              "xpath:position"
+            ]
+          ],
+          "value": "${email}"
+        },
+        {
+          "id": "0fd68aeb-0836-4281-a0a0-43944c477d4e",
+          "comment": "",
+          "command": "click",
+          "target": "id=password",
+          "targets": [
+            [
+              "id=password",
+              "id"
+            ],
+            [
+              "name=password",
+              "name"
+            ],
+            [
+              "css=#password",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='password']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-3184-container']/div/div/div/div/div[2]/div/form/div/div[2]/div/div/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[2]/div/div/input",
+              "xpath:position"
+            ]
+          ],
+          "value": "${password}"
+        },
+        {
+          "id": "92719185-f1a0-440d-b383-cedbe25e2932",
+          "comment": "",
+          "command": "type",
+          "target": "id=password",
+          "targets": [
+            [
+              "id=password",
+              "id"
+            ],
+            [
+              "name=password",
+              "name"
+            ],
+            [
+              "css=#password",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='password']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-3184-container']/div/div/div/div/div[2]/div/form/div/div[2]/div/div/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[2]/div/div/input",
+              "xpath:position"
+            ]
+          ],
+          "value": "${password}"
+        },
+        {
+          "id": "299860b8-bef0-4607-8cb4-8b1560f062c1",
+          "comment": "",
+          "command": "click",
+          "target": "css=.\\_91e21052:nth-child(2)",
+          "targets": [
+            [
+              "css=.\\_91e21052:nth-child(2)",
+              "css:finder"
+            ],
+            [
+              "xpath=//button[@type='button']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-3184-container']/div/div/div/div/div[2]/div/form/button",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//form/button",
+              "xpath:position"
+            ],
+            [
+              "xpath=//button[contains(.,'Log in')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "b7d71a46-dd04-4b47-b233-030637376c78",
+          "comment": "",
+          "command": "click",
+          "target": "css=.\\_1e086faf",
+          "targets": [
+            [
+              "css=.\\_1e086faf",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='body-wrapper']/div",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div/div",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "d6576a46-0d57-40a2-bf34-a788a20a8abd",
+          "comment": "",
+          "command": "click",
+          "target": "css=.b6da2e8f:nth-child(3) .\\_93a65171",
+          "targets": [
+            [
+              "css=.b6da2e8f:nth-child(3) .\\_93a65171",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='body-wrapper']/div/header/div/a[2]/div/span",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//a[2]/div/span",
+              "xpath:position"
+            ],
+            [
+              "xpath=//span[contains(.,'Properties')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "7650c361-7d96-46bf-9e4d-8ff8ff40e391",
+          "comment": "",
+          "command": "click",
+          "target": "css=.a09b9f54:nth-child(1) .\\_387b02bb",
+          "targets": [
+            [
+              "css=.a09b9f54:nth-child(1) .\\_387b02bb",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "ecf0509e-2e64-4286-b2ae-d7b4a13530e6",
+          "comment": "",
+          "command": "click",
+          "target": "css=.c279dfd2:nth-child(2)",
+          "targets": [
+            [
+              "css=.c279dfd2:nth-child(2)",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='body-wrapper']/div/div[2]/div/div/div/div/form/div/div/div/div/div/div[2]/div[2]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//form/div/div/div/div/div/div[2]/div[2]",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "d8980d0b-6825-4bcd-ba36-13d6db64b77d",
+          "comment": "",
+          "command": "click",
+          "target": "css=.\\_948d9e0a > .\\_91e21052",
+          "targets": [
+            [
+              "css=.\\_948d9e0a > .\\_91e21052",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='submit'])[2]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='body-wrapper']/div/div[2]/div/div/div/div/form/div/div[2]/div[4]/button",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[4]/button",
+              "xpath:position"
+            ],
+            [
+              "xpath=//button[contains(.,'Find')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "d1a4b4de-fca1-4fc9-acce-593fee33dd72",
+          "comment": "",
+          "command": "runScript",
+          "target": "window.scrollTo(0,216)",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5e05735c-4f6f-46db-a328-0de1d28a7ad2",
+          "comment": "",
+          "command": "click",
+          "target": "css=.undefined:nth-child(1) > .e25f1844 > .\\_637fa00f .d2f78172",
+          "targets": [
+            [
+              "css=.undefined:nth-child(1) > .e25f1844 > .\\_637fa00f .d2f78172",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='body-wrapper']/div[3]/header[2]/div/div/div/div[2]/div[2]/div[2]/div[2]/div[3]/ul/li/article/div[2]/div/a/div",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//article/div[2]/div/a/div",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "51455202-734f-433e-a349-6d5841108a5a",
+          "comment": "",
+          "command": "runScript",
+          "target": "window.scrollTo(0,0)",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "fa9d1d84-a234-4c11-9b00-f8cdd207018b",
+          "comment": "",
+          "command": "runScript",
+          "target": "window.scrollTo(0,16.799999237060547)",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "8f57a716-8a83-4574-8dc4-533bd96f218a",
+          "comment": "",
+          "command": "runScript",
+          "target": "window.scrollTo(0,599.2000122070312)",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "0bb3bf8f-2338-4efa-8c30-4130ab92fdc7",
+          "comment": "",
+          "command": "click",
+          "target": "css=.\\_7b645e0b .b3869ec5",
+          "targets": [
+            [
+              "css=.\\_7b645e0b .b3869ec5",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "69f7e355-f84c-471a-b9a9-e6f4e19b63ae",
+          "comment": "property is rentable",
+          "command": "assertText",
+          "target": "css=.\\_948d9e0a:nth-child(2) > .\\_948d9e0a > .\\_8206696c:nth-child(1)",
+          "targets": [
+            [
+              "css=.\\_948d9e0a:nth-child(2) > .\\_948d9e0a > .\\_8206696c:nth-child(1)",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='body-wrapper']/div[3]/header[2]/div/div/div/div[4]/div[3]/div[2]/div/div[2]/div/span",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[2]/div/div[2]/div/span",
+              "xpath:position"
+            ],
+            [
+              "xpath=//span[contains(.,'Rental Frequency')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": "Rental Frequency"
+        }
+      ]
+    },
+    {
+      "id": "7750ef10-5793-4234-9caf-930b02322fd8",
+      "name": "RemoveWishlist",
+      "commands": [
+        {
+          "id": "cb063172-b695-48e3-9524-abfea9be4c4f",
+          "comment": "",
+          "command": "open",
+          "target": "https://www.dubizzle.com.eg/en/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "07530705-92a7-4ba0-ad3f-65964cc48e34",
+          "comment": "",
+          "command": "setWindowSize",
+          "target": "1024x628",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "cce76a71-7644-422f-8c9e-628e82a0d5c8",
+          "comment": "",
+          "command": "mouseOver",
+          "target": "css=.\\_37208bb9 > .a1c1940e",
+          "targets": [
+            [
+              "css=.\\_37208bb9 > .a1c1940e",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='body-wrapper']/div/header/div[2]/div[3]/div/button/span",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button/span",
+              "xpath:position"
+            ],
+            [
+              "xpath=//span[contains(.,'Login')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "4edab5dc-21cc-448a-beb4-cd4dacd39380",
+          "comment": "",
+          "command": "click",
+          "target": "css=.\\_37208bb9 > .a1c1940e",
+          "targets": [
+            [
+              "css=.\\_37208bb9 > .a1c1940e",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='body-wrapper']/div/header/div[2]/div[3]/div/button/span",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button/span",
+              "xpath:position"
+            ],
+            [
+              "xpath=//span[contains(.,'Login')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "61d1ad91-3a03-4474-8bad-c980f24cdf5e",
+          "comment": "",
+          "command": "mouseOut",
+          "target": "css=.\\_37208bb9 > .a1c1940e",
+          "targets": [
+            [
+              "css=.\\_37208bb9 > .a1c1940e",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='body-wrapper']/div/header/div[2]/div[3]/div/button/span",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button/span",
+              "xpath:position"
+            ],
+            [
+              "xpath=//span[contains(.,'Login')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "fd0f0006-3d2c-4324-bbc2-8d3c5e63886a",
+          "comment": "",
+          "command": "click",
+          "target": "css=.\\_91e21052:nth-child(4) > .\\_30de236c",
+          "targets": [
+            [
+              "css=.\\_91e21052:nth-child(4) > .\\_30de236c",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-2075-container']/div/div/div/div/div[2]/div/div[2]/button[3]/span",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[3]/span",
+              "xpath:position"
+            ],
+            [
+              "xpath=//span[contains(.,'Login with Email')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "1b45edf2-1a9a-4096-ad02-411b7bf14c57",
+          "comment": "",
+          "command": "click",
+          "target": "id=email",
+          "targets": [
+            [
+              "id=email",
+              "id"
+            ],
+            [
+              "name=email",
+              "name"
+            ],
+            [
+              "css=#email",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='email']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-2075-container']/div/div/div/div/div[2]/div/form/div/div/div/div/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//form/div/div/div/div/input",
+              "xpath:position"
+            ]
+          ],
+          "value": "${email}"
+        },
+        {
+          "id": "a9ac9292-0b24-48dc-aaf0-adf75bf3ad56",
+          "comment": "",
+          "command": "type",
+          "target": "id=email",
+          "targets": [
+            [
+              "id=email",
+              "id"
+            ],
+            [
+              "name=email",
+              "name"
+            ],
+            [
+              "css=#email",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='email']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-2075-container']/div/div/div/div/div[2]/div/form/div/div/div/div/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//form/div/div/div/div/input",
+              "xpath:position"
+            ]
+          ],
+          "value": "${email}"
+        },
+        {
+          "id": "19d11e9c-9cbe-41c9-91a2-522affb50820",
+          "comment": "",
+          "command": "click",
+          "target": "id=password",
+          "targets": [
+            [
+              "id=password",
+              "id"
+            ],
+            [
+              "name=password",
+              "name"
+            ],
+            [
+              "css=#password",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='password']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-2075-container']/div/div/div/div/div[2]/div/form/div/div[2]/div/div/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[2]/div/div/input",
+              "xpath:position"
+            ]
+          ],
+          "value": "${password}"
+        },
+        {
+          "id": "415bb263-7e64-426d-8241-2d2667a77754",
+          "comment": "",
+          "command": "type",
+          "target": "id=password",
+          "targets": [
+            [
+              "id=password",
+              "id"
+            ],
+            [
+              "name=password",
+              "name"
+            ],
+            [
+              "css=#password",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='password']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-2075-container']/div/div/div/div/div[2]/div/form/div/div[2]/div/div/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[2]/div/div/input",
+              "xpath:position"
+            ]
+          ],
+          "value": "${password}"
+        },
+        {
+          "id": "7aab6b42-825b-4adc-86a7-8f2d6962f756",
+          "comment": "",
+          "command": "click",
+          "target": "css=.\\_91e21052:nth-child(2)",
+          "targets": [
+            [
+              "css=.\\_91e21052:nth-child(2)",
+              "css:finder"
+            ],
+            [
+              "xpath=//button[@type='button']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-2075-container']/div/div/div/div/div[2]/div/form/button",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//form/button",
+              "xpath:position"
+            ],
+            [
+              "xpath=//button[contains(.,'Log in')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "60401755-2737-4a6b-b8bc-7b69b32b963d",
+          "comment": "",
+          "command": "mouseOver",
+          "target": "css=.\\_91e21052:nth-child(4)",
+          "targets": [
+            [
+              "css=.\\_91e21052:nth-child(4)",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='submit'])[4]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-2075-container']/div/div/div/div/div[2]/div/div[2]/button[3]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[3]",
+              "xpath:position"
+            ],
+            [
+              "xpath=//button[contains(.,'Login with Email')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "7061ae21-0bda-4e4c-be3a-07f592cb46ae",
+          "comment": "",
+          "command": "click",
+          "target": "css=.\\_42021e4e",
+          "targets": [
+            [
+              "css=.\\_42021e4e",
+              "css:finder"
+            ],
+            [
+              "xpath=//img[@alt='User profile dropdown arrow']",
+              "xpath:img"
+            ],
+            [
+              "xpath=//div[@id='body-wrapper']/div/header/div[2]/div[3]/div/div[2]/div/img",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[2]/div/img",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "813b54bd-24b6-46fe-9a18-7937a8096433",
+          "comment": "",
+          "command": "click",
+          "target": "css=.\\_44f19eb5:nth-child(2) > a:nth-child(3) .a1c1940e",
+          "targets": [
+            [
+              "css=.\\_44f19eb5:nth-child(2) > a:nth-child(3) .a1c1940e",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='body-wrapper']/div/header/div[2]/div[3]/div/div[2]/div[2]/div/div[2]/a[3]/div/span",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//a[3]/div/span",
+              "xpath:position"
+            ],
+            [
+              "xpath=//span[contains(.,'Favourites & Saved searches')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "3a5c53f3-ed5d-4c92-897f-946ba831a363",
+          "comment": "",
+          "command": "click",
+          "target": "css=.undefined:nth-child(1) use",
+          "targets": [
+            [
+              "css=.undefined:nth-child(1) use",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "2218e1a3-f664-48f0-9970-939521426555",
+          "comment": "",
+          "command": "verifyElementNotPresent",
+          "target": "css=.undefined:nth-child(1) .\\_876031e4 > a > .\\_9dfeb3c2",
+          "targets": [
+            [
+              "css=.undefined:nth-child(1) .\\_876031e4 > a > .\\_9dfeb3c2",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='body-wrapper']/div[4]/div[2]/div[2]/div/div/div/div/ul/li/article/div[2]/a/div",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[2]/a/div",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "b3fd7849-cb39-49dc-b3ed-540457ec6b14",
+      "name": "quickApply",
+      "commands": [
+        {
+          "id": "0d8aabbf-4bde-4b7d-8511-d120f9e252f9",
+          "comment": "",
+          "command": "open",
+          "target": "https://www.dubizzle.com.eg/en/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "f143467a-0f4a-4985-a8aa-8c41c34c6f5d",
+          "comment": "",
+          "command": "setWindowSize",
+          "target": "1550x838",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "95afe29f-a4d9-440e-b457-5af5ce0f29a5",
+          "comment": "",
+          "command": "mouseOver",
+          "target": "css=.\\_37208bb9",
+          "targets": [
+            [
+              "css=.\\_37208bb9",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='body-wrapper']/div/header/div[2]/div[3]/div/button",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[3]/div/button",
+              "xpath:position"
+            ],
+            [
+              "xpath=//button[contains(.,'Login')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "bd0f9e92-08c4-446b-828d-bd159fc8fd1d",
+          "comment": "",
+          "command": "mouseOut",
+          "target": "css=.\\_37208bb9",
+          "targets": [
+            [
+              "css=.\\_37208bb9",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='body-wrapper']/div/header/div[2]/div[3]/div/button",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[3]/div/button",
+              "xpath:position"
+            ],
+            [
+              "xpath=//button[contains(.,'Login')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "4c475405-2129-49c4-bd1b-a6a0b68a2df5",
+          "comment": "",
+          "command": "click",
+          "target": "css=.\\_37208bb9 > .a1c1940e",
+          "targets": [
+            [
+              "css=.\\_37208bb9 > .a1c1940e",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='body-wrapper']/div/header/div[2]/div[3]/div/button/span",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button/span",
+              "xpath:position"
+            ],
+            [
+              "xpath=//span[contains(.,'Login')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "448ae492-89c8-4bb7-a2cc-e4c4b5c14da6",
+          "comment": "",
+          "command": "mouseOver",
+          "target": "css=.\\_91e21052:nth-child(4)",
+          "targets": [
+            [
+              "css=.\\_91e21052:nth-child(4)",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='submit'])[4]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-56-container']/div/div/div/div/div[2]/div/div[2]/button[3]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[3]",
+              "xpath:position"
+            ],
+            [
+              "xpath=//button[contains(.,'Login with Email')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "2237128e-7f21-4f06-8676-429c1bc2d7fd",
+          "comment": "",
+          "command": "click",
+          "target": "css=.\\_91e21052:nth-child(4)",
+          "targets": [
+            [
+              "css=.\\_91e21052:nth-child(4)",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='submit'])[4]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-56-container']/div/div/div/div/div[2]/div/div[2]/button[3]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[3]",
+              "xpath:position"
+            ],
+            [
+              "xpath=//button[contains(.,'Login with Email')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "bb51bd06-9463-4f0c-8d24-7385466755d2",
+          "comment": "",
+          "command": "type",
+          "target": "id=email",
+          "targets": [
+            [
+              "id=email",
+              "id"
+            ],
+            [
+              "name=email",
+              "name"
+            ],
+            [
+              "css=#email",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='email']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-56-container']/div/div/div/div/div[2]/div/form/div/div/div/div/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//form/div/div/div/div/input",
+              "xpath:position"
+            ]
+          ],
+          "value": "${email}"
+        },
+        {
+          "id": "6a51abb2-71dc-4031-bd0b-feaee40df86d",
+          "comment": "",
+          "command": "click",
+          "target": "id=password",
+          "targets": [
+            [
+              "id=password",
+              "id"
+            ],
+            [
+              "name=password",
+              "name"
+            ],
+            [
+              "css=#password",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='password']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-56-container']/div/div/div/div/div[2]/div/form/div/div[2]/div/div/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[2]/div/div/input",
+              "xpath:position"
+            ]
+          ],
+          "value": "${password}"
+        },
+        {
+          "id": "1a7f5320-79ab-49b4-8b1b-2ae12237e520",
+          "comment": "",
+          "command": "type",
+          "target": "id=password",
+          "targets": [
+            [
+              "id=password",
+              "id"
+            ],
+            [
+              "name=password",
+              "name"
+            ],
+            [
+              "css=#password",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='password']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-56-container']/div/div/div/div/div[2]/div/form/div/div[2]/div/div/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[2]/div/div/input",
+              "xpath:position"
+            ]
+          ],
+          "value": "${password}"
+        },
+        {
+          "id": "9400ff1f-1ae2-4074-b01d-d3c74f46cac1",
+          "comment": "",
+          "command": "click",
+          "target": "css=.\\_91e21052:nth-child(2)",
+          "targets": [
+            [
+              "css=.\\_91e21052:nth-child(2)",
+              "css:finder"
+            ],
+            [
+              "xpath=//button[@type='button']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-56-container']/div/div/div/div/div[2]/div/form/button",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//form/button",
+              "xpath:position"
+            ],
+            [
+              "xpath=//button[contains(.,'Log in')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "96f44af7-5f99-461d-a73c-c7d83aab33f4",
+          "comment": "",
+          "command": "click",
+          "target": "linkText=Jobs",
+          "targets": [
+            [
+              "linkText=Jobs",
+              "linkText"
+            ],
+            [
+              "css=.\\_654b7913:nth-child(4) .\\_3e318f44",
+              "css:finder"
+            ],
+            [
+              "xpath=//a[contains(text(),'Jobs')]",
+              "xpath:link"
+            ],
+            [
+              "xpath=//div[@id='body-wrapper']/div/div/div/div/div/div[4]/div/span/a",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//a[contains(@href, '/en/jobs/')]",
+              "xpath:href"
+            ],
+            [
+              "xpath=//div[4]/div/span/a",
+              "xpath:position"
+            ],
+            [
+              "xpath=//a[contains(.,'Jobs')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "85991998-01e0-4998-be9a-af7c043fd38a",
+          "comment": "",
+          "command": "mouseOver",
+          "target": "linkText=Jobs",
+          "targets": [
+            [
+              "linkText=Jobs",
+              "linkText"
+            ],
+            [
+              "css=.\\_654b7913:nth-child(4) .\\_3e318f44",
+              "css:finder"
+            ],
+            [
+              "xpath=//a[contains(text(),'Jobs')]",
+              "xpath:link"
+            ],
+            [
+              "xpath=//div[@id='body-wrapper']/div/div/div/div/div/div[4]/div/span/a",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//a[contains(@href, '/en/jobs/')]",
+              "xpath:href"
+            ],
+            [
+              "xpath=//div[4]/div/span/a",
+              "xpath:position"
+            ],
+            [
+              "xpath=//a[contains(.,'Jobs')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "9c9a8669-1a4d-4e3c-aea4-5f6068793516",
+          "comment": "",
+          "command": "mouseOver",
+          "target": "linkText=Jobs",
+          "targets": [
+            [
+              "linkText=Jobs",
+              "linkText"
+            ],
+            [
+              "css=.\\_654b7913:nth-child(4) .\\_3e318f44",
+              "css:finder"
+            ],
+            [
+              "xpath=//a[contains(text(),'Jobs')]",
+              "xpath:link"
+            ],
+            [
+              "xpath=//div[@id='body-wrapper']/div[4]/div/div/div/div/div[4]/div/span/a",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//a[contains(@href, '/en/jobs/')]",
+              "xpath:href"
+            ],
+            [
+              "xpath=//div[4]/div/span/a",
+              "xpath:position"
+            ],
+            [
+              "xpath=//a[contains(.,'Jobs')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "3ef1efe6-74eb-43c4-87c8-6ae55719d305",
+          "comment": "",
+          "command": "mouseOut",
+          "target": "linkText=Jobs",
+          "targets": [
+            [
+              "linkText=Jobs",
+              "linkText"
+            ],
+            [
+              "css=.\\_654b7913:nth-child(4) .\\_3e318f44",
+              "css:finder"
+            ],
+            [
+              "xpath=//a[contains(text(),'Jobs')]",
+              "xpath:link"
+            ],
+            [
+              "xpath=//div[@id='body-wrapper']/div[4]/div/div/div/div/div[4]/div/span/a",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//a[contains(@href, '/en/jobs/')]",
+              "xpath:href"
+            ],
+            [
+              "xpath=//div[4]/div/span/a",
+              "xpath:position"
+            ],
+            [
+              "xpath=//a[contains(.,'Jobs')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "8cd503d3-c2a8-4e8d-bf77-ccbb3d4b7d5a",
+          "comment": "",
+          "command": "click",
+          "target": "css=.\\_948d9e0a:nth-child(2) > .\\_948d9e0a > .\\_948d9e0a .f3ae5058",
+          "targets": [
+            [
+              "css=.\\_948d9e0a:nth-child(2) > .\\_948d9e0a > .\\_948d9e0a .f3ae5058",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='body-wrapper']/div[4]/header[2]/div/div/div/div[2]/div[2]/div[2]/div[2]/div[3]/ul/li[4]/article/div[2]/div/div/div[4]/div/div/button/span/span",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[4]/div/div/button/span/span",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "8c511355-d777-4a27-86e9-e355ca3c60a0",
+          "comment": "",
+          "command": "runScript",
+          "target": "window.scrollTo(0,0)",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "925a2baf-c322-47d9-8ba7-da53ecb4a6b1",
+          "comment": "",
+          "command": "click",
+          "target": "id=phoneNumber",
+          "targets": [
+            [
+              "id=phoneNumber",
+              "id"
+            ],
+            [
+              "name=phoneNumber",
+              "name"
+            ],
+            [
+              "css=#phoneNumber",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='phoneNumber']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-4824-container']/div/div/div/div/div[2]/form/div/div[2]/div/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[2]/div/input",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "8e601a70-0726-492b-ad0b-66ff2691bf29",
+          "comment": "",
+          "command": "click",
+          "target": "id=phoneNumber",
+          "targets": [
+            [
+              "id=phoneNumber",
+              "id"
+            ],
+            [
+              "name=phoneNumber",
+              "name"
+            ],
+            [
+              "css=#phoneNumber",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='phoneNumber']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-4824-container']/div/div/div/div/div[2]/form/div/div[2]/div/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[2]/div/input",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "8838a03a-a35d-471e-8cd1-a5ac7782b82d",
+          "comment": "",
+          "command": "doubleClick",
+          "target": "id=phoneNumber",
+          "targets": [
+            [
+              "id=phoneNumber",
+              "id"
+            ],
+            [
+              "name=phoneNumber",
+              "name"
+            ],
+            [
+              "css=#phoneNumber",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='phoneNumber']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-4824-container']/div/div/div/div/div[2]/form/div/div[2]/div/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[2]/div/input",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "56393b9d-2068-4bff-90d1-bec40b6be746",
+          "comment": "",
+          "command": "click",
+          "target": "id=email",
+          "targets": [
+            [
+              "id=email",
+              "id"
+            ],
+            [
+              "name=email",
+              "name"
+            ],
+            [
+              "css=#email",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='email']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-4824-container']/div/div/div/div/div[2]/form/div/div[3]/div/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[3]/div/input",
+              "xpath:position"
+            ]
+          ],
+          "value": "${email}"
+        },
+        {
+          "id": "af1dc78d-e2a7-4cb4-be7f-0d3cfa97a7e4",
+          "comment": "",
+          "command": "click",
+          "target": "id=Location",
+          "targets": [
+            [
+              "id=Location",
+              "id"
+            ],
+            [
+              "name=Location",
+              "name"
+            ],
+            [
+              "css=#Location",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='Location']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-4824-container']/div/div/div/div/div[2]/form/div/div[4]/div/div/div/div/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[4]/div/div/div/div/input",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "15795f54-5fcf-47e0-b32a-76ec9278a17b",
+          "comment": "",
+          "command": "click",
+          "target": "css=.c279dfd2:nth-child(3)",
+          "targets": [
+            [
+              "css=.c279dfd2:nth-child(3)",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-4824-container']/div/div/div/div/div[2]/form/div/div[4]/div/div/div/div[2]/div[3]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[4]/div/div/div/div[2]/div[3]",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "d5041f42-c440-4a3b-9e9f-452d3566bcfe",
+          "comment": "",
+          "command": "click",
+          "target": "id=City",
+          "targets": [
+            [
+              "id=City",
+              "id"
+            ],
+            [
+              "name=City",
+              "name"
+            ],
+            [
+              "css=#City",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='City']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-4824-container']/div/div/div/div/div[2]/form/div/div[5]/div/div/div/div/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[5]/div/div/div/div/input",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "bf9e3dac-a40a-4e12-9d79-70e33333237b",
+          "comment": "",
+          "command": "type",
+          "target": "id=City",
+          "targets": [
+            [
+              "id=City",
+              "id"
+            ],
+            [
+              "name=City",
+              "name"
+            ],
+            [
+              "css=#City",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='City']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-4824-container']/div/div/div/div/div[2]/form/div/div[5]/div/div/div/div/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[5]/div/div/div/div/input",
+              "xpath:position"
+            ]
+          ],
+          "value": "Abu Qir"
+        },
+        {
+          "id": "b3c6e306-a100-4887-8d3c-25a47d67b515",
+          "comment": "",
+          "command": "click",
+          "target": "css=.c279dfd2",
+          "targets": [
+            [
+              "css=.c279dfd2",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-4824-container']/div/div/div/div/div[2]/form/div/div[5]/div/div/div/div[2]/div",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[5]/div/div/div/div[2]/div",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "0cff11aa-8f55-4f25-8b82-4d99fe3f7278",
+          "comment": "",
+          "command": "click",
+          "target": "id=currentJob",
+          "targets": [
+            [
+              "id=currentJob",
+              "id"
+            ],
+            [
+              "name=currentJob",
+              "name"
+            ],
+            [
+              "css=#currentJob",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='currentJob']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-4824-container']/div/div/div/div/div[2]/form/div/div[6]/div/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[6]/div/input",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "6d80de52-cb3a-4f2e-a8f3-d223b9d070d4",
+          "comment": "",
+          "command": "click",
+          "target": "id=experienceDescription",
+          "targets": [
+            [
+              "id=experienceDescription",
+              "id"
+            ],
+            [
+              "name=experienceDescription",
+              "name"
+            ],
+            [
+              "css=#experienceDescription",
+              "css:finder"
+            ],
+            [
+              "xpath=//textarea[@id='experienceDescription']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-4824-container']/div/div/div/div/div[2]/form/div/div[7]/div/textarea",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//textarea",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "7b79ea8c-0d29-4adb-8c4d-2da36370bfd9",
+          "comment": "",
+          "command": "click",
+          "target": "id=experienceLevel",
+          "targets": [
+            [
+              "id=experienceLevel",
+              "id"
+            ],
+            [
+              "css=#experienceLevel",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='experienceLevel']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-4824-container']/div/div/div/div/div[2]/form/div/div[8]/div/div/div/div",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//form/div/div[8]/div/div/div/div",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "603d9567-fc24-4e06-b2a7-9d6a4dbebc7f",
+          "comment": "",
+          "command": "click",
+          "target": "css=.\\_878cdf88",
+          "targets": [
+            [
+              "css=.\\_878cdf88",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-4824-container']/div/div/div/div/div[2]/form/div/div[8]/div/div[2]/div[2]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[8]/div/div[2]/div[2]",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "26804906-e9d9-421b-a009-6c5ac5bd1201",
+          "comment": "",
+          "command": "click",
+          "target": "id=educationLevel",
+          "targets": [
+            [
+              "id=educationLevel",
+              "id"
+            ],
+            [
+              "css=#educationLevel",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='educationLevel']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-4824-container']/div/div/div/div/div[2]/form/div/div[9]/div/div/div/div",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[9]/div/div/div/div",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "47b39b5e-c1cc-42c7-ad31-83e6b1555e08",
+          "comment": "",
+          "command": "click",
+          "target": "css=.\\_878cdf88",
+          "targets": [
+            [
+              "css=.\\_878cdf88",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-4824-container']/div/div/div/div/div[2]/form/div/div[9]/div/div[2]/div[2]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[9]/div/div[2]/div[2]",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "c78dfcc3-353c-42f7-9b0e-8a32d5740aff",
+          "comment": "",
+          "command": "click",
+          "target": "css=.\\_7495fb99",
+          "targets": [
+            [
+              "css=.\\_7495fb99",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='submit'])[107]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-4824-container']/div/div/div/div/div[2]/form/div[2]/button",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//form/div[2]/button",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "feba68d9-17ec-4ed5-beef-433eef477d60",
+          "comment": "",
+          "command": "mouseOver",
+          "target": "css=.\\_7495fb99",
+          "targets": [
+            [
+              "css=.\\_7495fb99",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='submit'])[107]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-4824-container']/div/div/div/div/div[2]/form/div[2]/button",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//form/div[2]/button",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "b0d914ec-7dd7-4071-8303-f70a80d90779",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=.b838025b",
+          "targets": [
+            [
+              "css=.b838025b",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='strat-strat-dialog-6171-container']/div/div/div/div/div[2]/span",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[6]/div/div/div/div/div[2]/span",
+              "xpath:position"
+            ],
+            [
+              "xpath=//span[contains(.,'Application sent!')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": "Application sent!"
+        }
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "386d1231-d4dc-480f-b28a-cefe511d70c9",
+      "name": "Default Suite",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 300,
+      "tests": []
+    }
+  ],
+  "urls": [
+    "https://www.dubizzle.com.eg/en/"
+  ],
+  "plugins": []
+}

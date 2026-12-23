@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- The three classes run at the same time, each in its own browser. -->
+<suite name="Dubizzle" parallel="classes" thread-count="3">
+    <listeners>
+        <listener class-name="org.dubizzel.listeners.CustomListeners"/>
+    </listeners>
+    <test name="All tests">
+        <classes>
+            <class name="org.dubizzel.tests.FilterAndWishlistPropertyTest"/>
+            <class name="org.dubizzel.tests.RemoveWishlistPropertyTest"/>
+            <class name="org.dubizzel.tests.QuickApplyTest"/>
+        </classes>
+    </test>
+</suite>
